@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.dynlogic.be/sitemap.xml
